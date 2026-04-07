@@ -1,0 +1,7 @@
+社内連絡先（2026年3月更新）
+
+田中 一郎　内線：101　mail: tanaka@example.com
+佐藤 花子　内線：102　mail: sato@example.com
+山田 次郎　内線：201　mail: yamada@example.com
+鈴木 三郎　内線：202　mail: suzuki@example.com
+林  四郎　内線：301　mail: hayashi@example.com
